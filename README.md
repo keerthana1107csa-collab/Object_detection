@@ -13,7 +13,7 @@ Lightweight: only `opencv-python`, `numpy` and `scipy` are needed (no PyTorch).
 ## Files
 - `main.py` : video input, detection, drawing, display, saving output
 - `sort.py` : SORT tracker
-- `main_ultralytics.py` : optional version using YOLOv8 (needs `pip install ultralytics`)
+
 - `requirements.txt` : dependencies
 
 ## Run
